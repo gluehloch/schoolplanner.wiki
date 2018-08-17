@@ -30,3 +30,6 @@ Ein mögliches Response Objekt könnte folgendermaßen aussehen:
     ]
 }
 ```
+
+# Frontend
+Bootstrap, Angular 6 und die [angular-calendar component](https://mattlewis92.github.io/angular-calendar/#/kitchen-sink).
