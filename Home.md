@@ -7,14 +7,14 @@
   Kursübersicht. Ohne Datumsbezug.
 
 ```Javascript
-    {
-        'course': 'ID-4711',
-        'courseName': 'Mathematik',
-        'class': 'ID-0815',
-        'className': '5c',
-        'queryDate': '2018-08-17 16:00:00',
-        'status': 'GREEN',
-        'startDate': '2018-08-17 08:00:00',
-        'endDate': '2018-08-17 09:30:00'
-    }
+{
+    'course': 'ID-4711',
+    'courseName': 'Mathematik',
+    'class': 'ID-0815',
+    'className': '5c',
+    'queryDate': '2018-08-17 16:00:00',
+    'status': 'GREEN',
+    'startDate': '2018-08-17 08:00:00',
+    'endDate': '2018-08-17 09:30:00'
+}
 ```
