@@ -6,6 +6,7 @@
 * `/school/{id}/class{id}/course/{id}`
   Kursübersicht. Ohne Datumsbezug.
 
+Ein mögliches Response Objekt könnte folgendermaßen aussehen:
 ```Javascript
 {
     'course': 'ID-4711',
