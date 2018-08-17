@@ -8,9 +8,10 @@
 
 ```Javascript
     {
-        'course': id,
+        'course': 'ID-4711',
         'courseName': 'Mathematik',
-        'class': id, 'className': '5c',
+        'class': 'ID-0815',
+        'className': '5c',
         'queryDate': '2018-08-17 16:00:00',
         'status': 'GREEN',
         'startDate': '2018-08-17 08:00:00',
