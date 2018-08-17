@@ -9,13 +9,24 @@
 Ein mögliches Response Objekt könnte folgendermaßen aussehen:
 ```Javascript
 {
-    'course': 'ID-4711',
-    'courseName': 'Mathematik',
     'class': 'ID-0815',
     'className': '5c',
-    'queryDate': '2018-08-17 16:00:00',
-    'status': 'GREEN',
-    'startDate': '2018-08-17 08:00:00',
-    'endDate': '2018-08-17 09:30:00'
+    'queryDate': '2018-08-17 07:15:00'
+    'courses': [
+        {
+            'course': 'ID-4711',
+            'courseName': 'Mathematik',
+            'status': 'GREEN',
+            'startDate': '2018-08-17 08:00:00',
+            'endDate': '2018-08-17 09:30:00'
+        },
+        {
+            'course': 'ID-4712',
+            'courseName': 'Deutsch',
+            'status': 'GREEN',
+            'startDate': '2018-08-17 10:00:00',
+            'endDate': '2018-08-17 11:30:00'
+        }
+    ]
 }
 ```
