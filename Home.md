@@ -6,7 +6,7 @@
 * `/school/{id}/class{id}/course/{id}`
   Kursübersicht. Ohne Datumsbezug.
 
-```JSON
+```Javascript
     {
         'course': id,
         'courseName': 'Mathematik',
